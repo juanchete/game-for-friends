@@ -1,0 +1,11 @@
+{
+  "name": "pee-patrol",
+  "version": "1.0.0",
+  "description": "Pixel-art arcade game: spray monkey-faced evils with pee to save your buddy!",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "python3 -m http.server 8080"
+  },
+  "keywords": ["game", "arcade", "canvas", "pixel-art"],
+  "license": "MIT"
+}
